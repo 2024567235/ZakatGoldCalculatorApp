@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ZakatGoldCalculator</string>
+    <string name="type_keep">Keep</string>
+    <string name="type_wear">Wear</string>
+    <string name="error_weight">Please enter gold weight</string>
+    <string name="error_value">Please enter gold value per gram</string>
+    <string name="calc_result">Total Gold Value: RM%.2f\nZakat Payable Amount: RM%.2f\nTotal Zakat: RM%.2f</string>
+    <string name="result_placeholder">Result</string>
+    <string name="share_text">Check out this Zakat Gold Calculator app!</string>
+    <string name="share_title">Share via</string>
+</resources>

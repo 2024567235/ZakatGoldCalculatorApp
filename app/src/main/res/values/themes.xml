@@ -1,0 +1,11 @@
+<resources>
+
+    <style name="Theme.ZakatGoldCalculator"
+        parent="Theme.Material3.Light">
+
+        <item name="colorPrimary">#000080</item>
+        <item name="colorPrimaryVariant">#000080</item>
+
+    </style>
+
+</resources>
